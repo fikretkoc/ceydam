@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ceyda ❤ Fikret</title>
+    <meta name="description" content="Ceyda ve Fikret için romantik bir sayfa">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="backdrop"></div>
+
+    <header class="hero">
+        <h1 class="couple">Ceyda &amp; Fikret</h1>
+        <p class="tag">Birlikte her an daha güzel.</p>
+        <div class="music-controls" role="group" aria-label="Müzik kontrolleri">
+            <button id="musicToggle" aria-label="Müziği aç/kapat">Müziği Başlat</button>
+            <button id="selectMusic" aria-label="Müzik dosyası seç">Müzik Seç</button>
+            <label class="vol">
+                <span>Ses</span>
+                <input id="volume" type="range" min="0" max="1" step="0.01" value="0.5" aria-label="Ses seviyesi">
+            </label>
+            <span id="musicStatus" class="music-status" aria-live="polite"></span>
+        </div>
+        <input id="filePicker" type="file" accept="audio/*" style="display:none" />
+    </header>
+
+    <main>
+        <section class="slideshow" aria-label="Fotoğraf gösterisi">
+            <div class="slide-layer layer-a"></div>
+            <div class="slide-layer layer-b"></div>
+            <div class="vignette"></div>
+            <div id="hearts" aria-hidden="true"></div>
+        </section>
+
+        <section class="poem" aria-live="polite">
+            <div class="poem-card">
+                <blockquote id="poemText" class="fade"></blockquote>
+                <cite id="poemSignature">— Ceyda ❤ Fikret</cite>
+            </div>
+        </section>
+
+        <section class="footer-note">
+            <p>Kalplerimiz aynı ritimde, adımlarımız aynı yolda.</p>
+        </section>
+    </main>
+
+    <audio id="bgm" loop>
+        <source src="" type="">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
